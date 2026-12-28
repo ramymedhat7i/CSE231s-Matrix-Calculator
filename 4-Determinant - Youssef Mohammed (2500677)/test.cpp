@@ -1,4 +1,4 @@
-// Tests for row operations and determinant
+
 #define main calculatorMain
 #include "ASU_PROGRAMMING_CODE.cpp"
 #undef main
